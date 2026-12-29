@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valuation Multiples Basics: free agent skill | Stock Research Skills</title>
+<meta name="description" content="Explains and calculates price and enterprise value multiples such as P/E, EV/EBITDA, EV/sales, price to book and free cash flow yield, with market value...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/stock-research-skills/skill/valuation-multiples-basics/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stock Research Skills">
+<meta property="og:title" content="Valuation Multiples Basics: free agent skill | Stock Research Skills">
+<meta property="og:description" content="Explains and calculates price and enterprise value multiples such as P/E, EV/EBITDA, EV/sales, price to book and free cash flow yield, with market value built from diluted shares, enterprise value...">
+<meta property="og:url" content="https://asimcreative.github.io/stock-research-skills/skill/valuation-multiples-basics/">
+<meta property="og:image" content="https://asimcreative.github.io/stock-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stock Research Skills: 18 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/stock-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3a5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/stock-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Valuation Multiples Basics","name":"Valuation Multiples Basics","description":"Explains and calculates price and enterprise value multiples such as P/E, EV/EBITDA, EV/sales, price to book and free cash flow yield, with market value built from diluted shares, enterprise value bridged item by item, numerators matched to denominators, and the cases where a low multiple is a trap. Use when someone asks \"what is the P/E\", \"is this stock cheap\", \"how do I calculate enterprise value\", \"EV/EBITDA explained\", or \"compare valuations\".","url":"https://asimcreative.github.io/stock-research-skills/skill/valuation-multiples-basics/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"valuation multiples basics, stock-research, fundamental-analysis, equity-research, annual-report, financial-statements","isPartOf":{"@type":"CreativeWork","name":"Stock Research Skills","url":"https://asimcreative.github.io/stock-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/stock-research-skills/skill/valuation-multiples-basics/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Stock Research Skills","item":"https://asimcreative.github.io/stock-research-skills/"},{"@type":"ListItem","position":2,"name":"Valuation Multiples Basics","item":"https://asimcreative.github.io/stock-research-skills/skill/valuation-multiples-basics/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Stock Research Skills</a> / Valuation Multiples Basics</nav>
+<h1>Valuation Multiples Basics</h1>
+<p>Explains and calculates price and enterprise value multiples such as P/E, EV/EBITDA, EV/sales, price to book and free cash flow yield, with market value built from diluted shares, enterprise value bridged item by item, numerators matched to denominators, and the cases where a low multiple is a trap. Use when someone asks &quot;what is the P/E&quot;, &quot;is this stock cheap&quot;, &quot;how do I calculate enterprise value&quot;, &quot;EV/EBITDA explained&quot;, or &quot;compare valuations&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/stock-research-skills/blob/main/skills/valuation-multiples-basics/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research practice. They are not financial advice, they make no buy or sell calls, and share prices can fall as well as rise. Check facts against the company's filings and talk to a licensed adviser before making investment decisions.</p>
+<div class="layout">
+<article class="skill">
+<p>A multiple divides what the market charges for a company by something the company produces, such as earnings, cash or sales. Multiples are quick and widely quoted, and they are easy to get wrong. The commonest error is pairing a number that belongs to shareholders with one that belongs to all capital providers. This skill builds each multiple from the parts, so the user can see what the number does and does not say. A multiple describes the price; it never shows on its own that a share is a bargain.</p>
+<h2 id="inputs">Inputs</h2>
+<ul><li>Share price and its date, given by the user or read from a current source they choose. Do not quote prices from memory.</li><li>Diluted share count from the latest filing (including options, restricted shares and convertible bonds that are in the money).</li><li>Borrowings, lease liabilities, cash, minority interests, preferred shares, and investments in associates, from the latest balance sheet.</li><li>Earnings, EBITDA, sales, book value and free cash flow for the period chosen: last full year, trailing twelve months, or a forecast the user supplies with its source.</li></ul>
+<h2 id="market-value-and-enterprise-value">Market value and enterprise value</h2>
+<pre><code class="language-text">market capitalisation = share price x diluted shares
+enterprise value      = market capitalisation
+                      + borrowings + lease liabilities (when paired with post-lease EBITDA)
+                      + minority interests + preferred shares
+                      - cash and short-term investments
+                      - investments in associates (optional, if their profit is not in the denominator)</code></pre>
+<p>Enterprise value is the price for the whole business, before deciding who owns which slice. That is why it pairs with measures earned for everyone (sales, EBITDA, operating profit), while market capitalisation pairs with measures left for shareholders (net profit, book equity, free cash flow to equity).</p>
+<h2 id="matching-pairs">Matching pairs</h2>
+<div class="table"><table><thead><tr><th>Multiple</th><th>Numerator</th><th>Denominator</th><th>Belongs to</th></tr></thead><tbody><tr><td>P/E</td><td>price per share</td><td>diluted EPS</td><td>Shareholders</td></tr><tr><td>Earnings yield</td><td>diluted EPS</td><td>price per share</td><td>Shareholders (inverse of P/E)</td></tr><tr><td>Price to book</td><td>market cap</td><td>shareholders' equity</td><td>Shareholders</td></tr><tr><td>FCF yield</td><td>free cash flow to equity</td><td>market cap</td><td>Shareholders</td></tr><tr><td>EV/sales</td><td>enterprise value</td><td>revenue</td><td>All capital</td></tr><tr><td>EV/EBITDA</td><td>enterprise value</td><td>EBITDA</td><td>All capital</td></tr><tr><td>EV/EBIT</td><td>enterprise value</td><td>operating profit</td><td>All capital</td></tr></tbody></table></div>
+<p>EV/EBIT is often better than EV/EBITDA for comparing companies with very different levels of capital spending, because EBIT charges for asset wear.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical. Price 20.00, diluted shares 50 million, so market cap 1,000 million. Borrowings 300, leases 100, cash 150, minority interests 50. Enterprise value = 1,000 + 300 + 100 + 50 - 150 = 1,300.</p>
+<ul><li>Net profit to shareholders 70, so diluted EPS = 1.40 and P/E = 20.00 / 1.40 = 14.3.</li><li>EBITDA after the lease adjustment 200, so EV/EBITDA = 6.5.</li><li>Operating profit 120, so EV/EBIT = 10.8.</li><li>Free cash flow to equity 55, so FCF yield = 55 / 1,000 = 5.5%.</li></ul>
+<p>If someone had used enterprise value over net profit, they would have got 18.6, a number that means nothing.</p>
+<h2 id="when-a-low-multiple-is-not-cheap">When a low multiple is not cheap</h2>
+<ul><li><strong>Peak earnings.</strong> A cyclical company often shows its lowest P/E when profits are at their highest, just before they fall. Look at earnings across a full cycle.</li><li><strong>One-off gains.</strong> A gain on an asset sale lifts this year's earnings and lowers the P/E. Use earnings without it.</li><li><strong>Debt.</strong> A low P/E with heavy debt can look the same as a higher P/E with none. EV-based multiples show the difference.</li><li><strong>Shrinking business.</strong> A low multiple may simply reflect falling sales or a business model under threat.</li><li><strong>Accounting differences.</strong> IFRS and US GAAP treat leases and some development costs differently, which shifts EBITDA. See the peer comparison skill for how to align them.</li><li><strong>Banks and insurers.</strong> EV/EBITDA does not apply. Price to book and P/E are the usual starting points, with their own sector caveats.</li></ul>
+<h2 id="forward-or-trailing">Forward or trailing</h2>
+<p>Trailing multiples use reported numbers that can be checked. Forward multiples use forecasts, which come from someone's estimate. When using a forward number, name the source and date of the forecast, and show the trailing number beside it.</p>
+<h2 id="give-the-answer">Give the answer</h2>
+<p>Show the bridge from price to market cap to enterprise value, the multiples with their formulas, and the same multiples for the company's own past and for peers if available. Say what the multiple implies in plain words, for example &quot;the market pays about 14 times last year's earnings&quot;. Then state the limits: multiples compare prices, they do not measure quality, and they are not a buy or sell signal. Decisions and any personal advice belong with the user and a licensed adviser.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/stock-research-skills --skill valuation-multiples-basics</code></pre><p>Or copy the <code>skills/valuation-multiples-basics</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inputs">Inputs</a></li><li><a href="#market-value-and-enterprise-value">Market value and enterprise value</a></li><li><a href="#matching-pairs">Matching pairs</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#when-a-low-multiple-is-not-cheap">When a low multiple is not cheap</a></li><li><a href="#forward-or-trailing">Forward or trailing</a></li><li><a href="#give-the-answer">Give the answer</a></li></ul></div>
+<div class="box"><h2>More Stock Research Skills</h2><ul><li><a href="../accounting-red-flags/">Accounting Red Flags</a></li><li><a href="../annual-report-reader/">Annual Report Reader</a></li><li><a href="../balance-sheet-health-check/">Balance Sheet Health Check</a></li><li><a href="../business-model-and-moat-analysis/">Business Model and Moat Analysis</a></li><li><a href="../cash-flow-quality-check/">Cash Flow Quality Check</a></li><li><a href="../discounted-cash-flow-basics/">Discounted Cash Flow Basics</a></li><li><a href="../dividend-sustainability-check/">Dividend Sustainability Check</a></li><li><a href="../earnings-call-notes/">Earnings Call Notes</a></li><li><a href="../financial-data-source-check/">Financial Data Source Check</a></li><li><a href="../financial-ratio-calculator/">Financial Ratio Calculator</a></li><li><a href="../income-statement-analysis/">Income Statement Analysis</a></li><li><a href="../industry-primer-builder/">Industry Primer Builder</a></li><li><a href="../investment-thesis-writer/">Investment Thesis Writer</a></li><li><a href="../management-and-governance-check/">Management and Governance Check</a></li><li><a href="../peer-comparison-table/">Peer Comparison Table</a></li><li><a href="../quarterly-results-review/">Quarterly Results Review</a></li><li><a href="../share-count-and-dilution-check/">Share Count and Dilution Check</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

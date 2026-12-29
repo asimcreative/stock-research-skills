@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Ratio Calculator: free agent skill | Stock Research Skills</title>
+<meta name="description" content="Calculates profitability, efficiency, debt and return ratios such as ROE, ROIC, margins, asset turnover and interest cover from a company's statements, with...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/stock-research-skills/skill/financial-ratio-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Stock Research Skills">
+<meta property="og:title" content="Financial Ratio Calculator: free agent skill | Stock Research Skills">
+<meta property="og:description" content="Calculates profitability, efficiency, debt and return ratios such as ROE, ROIC, margins, asset turnover and interest cover from a company's statements, with each formula written out, trailing twelve...">
+<meta property="og:url" content="https://asimcreative.github.io/stock-research-skills/skill/financial-ratio-calculator/">
+<meta property="og:image" content="https://asimcreative.github.io/stock-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stock Research Skills: 18 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/stock-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3a5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/stock-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Financial Ratio Calculator","name":"Financial Ratio Calculator","description":"Calculates profitability, efficiency, debt and return ratios such as ROE, ROIC, margins, asset turnover and interest cover from a company's statements, with each formula written out, trailing twelve month figures built correctly, average balances used where they belong, and the cases where a ratio stops meaning anything flagged. Use when someone asks \"calculate ROE\", \"what is ROIC\", \"work out the ratios\", or \"is this return on capital good\".","url":"https://asimcreative.github.io/stock-research-skills/skill/financial-ratio-calculator/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"financial ratio calculator, stock-research, fundamental-analysis, equity-research, annual-report, financial-statements","isPartOf":{"@type":"CreativeWork","name":"Stock Research Skills","url":"https://asimcreative.github.io/stock-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/stock-research-skills/skill/financial-ratio-calculator/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Stock Research Skills","item":"https://asimcreative.github.io/stock-research-skills/"},{"@type":"ListItem","position":2,"name":"Financial Ratio Calculator","item":"https://asimcreative.github.io/stock-research-skills/skill/financial-ratio-calculator/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Stock Research Skills</a> / Financial Ratio Calculator</nav>
+<h1>Financial Ratio Calculator</h1>
+<p>Calculates profitability, efficiency, debt and return ratios such as ROE, ROIC, margins, asset turnover and interest cover from a company's statements, with each formula written out, trailing twelve month figures built correctly, average balances used where they belong, and the cases where a ratio stops meaning anything flagged. Use when someone asks &quot;calculate ROE&quot;, &quot;what is ROIC&quot;, &quot;work out the ratios&quot;, or &quot;is this return on capital good&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/stock-research-skills/blob/main/skills/financial-ratio-calculator/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research practice. They are not financial advice, they make no buy or sell calls, and share prices can fall as well as rise. Check facts against the company's filings and talk to a licensed adviser before making investment decisions.</p>
+<div class="layout">
+<article class="skill">
+<p>Ratios make companies of different sizes comparable, but only when they are computed the same way. Two websites can show two different ROE figures for the same company because one used year-end equity and the other used the average, or one used adjusted profit. This skill computes ratios from the filings with each formula shown, so the user can check every step and compare like with like.</p>
+<h2 id="inputs-and-conventions-to-agree-first">Inputs and conventions to agree first</h2>
+<ul><li>Source statements and the periods. Prefer the filings over a data site.</li><li>Which profit figure: statutory or the company's adjusted one. Default to statutory and show adjusted alongside if the user wants it.</li><li>Period basis: last full year, or trailing twelve months (TTM).</li><li>Balance sheet basis: average of opening and closing balances for return and turnover ratios, closing balances for point-in-time ratios such as debt to equity.</li><li>Tax rate for ROIC: the effective rate from the tax note, or a rate the user chooses. Say which.</li></ul>
+<h2 id="trailing-twelve-months">Trailing twelve months</h2>
+<pre><code class="language-text">TTM = last full year + current year to date - same period of last year to date</code></pre>
+<p>Or add the last four quarters when quarters are reported separately. Do not add four quarters if some are reported only as year-to-date figures; subtract first. Balance sheet items are never summed; use the latest balance, or an average of balances.</p>
+<h2 id="ratio-sheet">Ratio sheet</h2>
+<div class="table"><table><thead><tr><th>Ratio</th><th>Formula</th><th>Note</th></tr></thead><tbody><tr><td>Gross margin</td><td>gross profit / revenue</td><td>Only when costs are shown by function</td></tr><tr><td>Operating margin</td><td>operating profit / revenue</td><td>Check what the company includes in operating profit</td></tr><tr><td>Net margin</td><td>profit to shareholders / revenue</td><td>Exclude minority interests</td></tr><tr><td>Asset turnover</td><td>revenue / average total assets</td><td>Low for utilities, high for retailers</td></tr><tr><td>ROA</td><td>profit to shareholders / average total assets</td><td>Useful for banks with care</td></tr><tr><td>ROE</td><td>profit to shareholders / average shareholders' equity</td><td>Inflated by debt and by buybacks that shrink equity</td></tr><tr><td>ROIC</td><td>NOPAT / average invested capital</td><td>See below</td></tr><tr><td>Interest cover</td><td>operating profit / interest expense</td><td>Lease interest included if leases are counted as debt</td></tr><tr><td>Debt to equity</td><td>total borrowings / shareholders' equity</td><td>Add lease liabilities consistently or not at all</td></tr><tr><td>Net debt to EBITDA</td><td>net debt / EBITDA</td><td>Match the lease treatment on both sides</td></tr></tbody></table></div>
+<h2 id="roic-step-by-step">ROIC, step by step</h2>
+<pre><code class="language-text">NOPAT            = operating profit x (1 - tax rate)
+invested capital = shareholders' equity + minority interests + borrowings
+                   + lease liabilities - cash not needed for operations
+ROIC             = NOPAT / average invested capital</code></pre>
+<p>Hypothetical example. Operating profit 150, tax rate 25%, so NOPAT is 112.5. Invested capital was 900 at the start of the year and 1,000 at the end, average 950. ROIC is 112.5 / 950 = 11.8%. If the same company earned 112.5 on average invested capital of 1,500 three years ago, the return has improved, and the next question is whether it came from better margins or from using less capital per unit of sales.</p>
+<p>Some analysts remove goodwill from invested capital to see returns on the operating assets, and keep it in to see returns on what was actually paid. Both are useful. Say which one is shown.</p>
+<h2 id="splitting-roe">Splitting ROE</h2>
+<p>ROE can be split into three drivers, which shows whether a high figure comes from the business or from debt:</p>
+<pre><code class="language-text">ROE = net margin x asset turnover x (average assets / average equity)</code></pre>
+<p>Hypothetical: margin 8%, turnover 1.2, assets to equity 2.5. ROE = 0.08 x 1.2 x 2.5 = 24%. A peer with the same 24% from a margin of 4% and assets to equity of 5 carries far more debt for the same return.</p>
+<h2 id="when-a-ratio-stops-meaning-anything">When a ratio stops meaning anything</h2>
+<ul><li>Negative or tiny equity makes ROE and debt to equity meaningless or absurdly large. Say so instead of printing a number.</li><li>Negative earnings make P/E and interest cover meaningless. Use revenue or cash measures instead and explain.</li><li>Banks and insurers: gross margin, EBITDA and net debt do not apply. Their own measures (such as capital ratios set by regulators) need a different skill and the regulator's definitions.</li><li>One-off gains or write-downs distort a single year. Show the ratio with and without them.</li><li>A recent large acquisition makes average balances misleading because the bought business was only owned for part of the year.</li></ul>
+<h2 id="present-it">Present it</h2>
+<p>A table with each ratio by year, the formula used, and the source line. Add a column with the peer median only if the peers were computed with the same formulas. Under the table, one or two sentences on the trend. Ratios describe the past. Remind the user that they do not on their own say whether the shares are cheap or a good buy, and that personal investment advice should come from someone licensed to give it.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/stock-research-skills --skill financial-ratio-calculator</code></pre><p>Or copy the <code>skills/financial-ratio-calculator</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inputs-and-conventions-to-agree-first">Inputs and conventions to agree first</a></li><li><a href="#trailing-twelve-months">Trailing twelve months</a></li><li><a href="#ratio-sheet">Ratio sheet</a></li><li><a href="#roic-step-by-step">ROIC, step by step</a></li><li><a href="#splitting-roe">Splitting ROE</a></li><li><a href="#when-a-ratio-stops-meaning-anything">When a ratio stops meaning anything</a></li><li><a href="#present-it">Present it</a></li></ul></div>
+<div class="box"><h2>More Stock Research Skills</h2><ul><li><a href="../accounting-red-flags/">Accounting Red Flags</a></li><li><a href="../annual-report-reader/">Annual Report Reader</a></li><li><a href="../balance-sheet-health-check/">Balance Sheet Health Check</a></li><li><a href="../business-model-and-moat-analysis/">Business Model and Moat Analysis</a></li><li><a href="../cash-flow-quality-check/">Cash Flow Quality Check</a></li><li><a href="../discounted-cash-flow-basics/">Discounted Cash Flow Basics</a></li><li><a href="../dividend-sustainability-check/">Dividend Sustainability Check</a></li><li><a href="../earnings-call-notes/">Earnings Call Notes</a></li><li><a href="../financial-data-source-check/">Financial Data Source Check</a></li><li><a href="../income-statement-analysis/">Income Statement Analysis</a></li><li><a href="../industry-primer-builder/">Industry Primer Builder</a></li><li><a href="../investment-thesis-writer/">Investment Thesis Writer</a></li><li><a href="../management-and-governance-check/">Management and Governance Check</a></li><li><a href="../peer-comparison-table/">Peer Comparison Table</a></li><li><a href="../quarterly-results-review/">Quarterly Results Review</a></li><li><a href="../share-count-and-dilution-check/">Share Count and Dilution Check</a></li><li><a href="../valuation-multiples-basics/">Valuation Multiples Basics</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

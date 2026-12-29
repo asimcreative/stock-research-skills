@@ -1,0 +1,16 @@
+{
+  "name": "stock-research-skills",
+  "description": "Researching a listed company from its annual report, ratios, earnings calls and valuation. 18 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "stock-research-skills",
+      "source": "./",
+      "description": "Researching a listed company from its annual report, ratios, earnings calls and valuation. 18 skills.",
+      "category": "productivity"
+    }
+  ]
+}

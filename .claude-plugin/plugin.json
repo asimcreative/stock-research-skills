@@ -1,0 +1,22 @@
+{
+  "name": "stock-research-skills",
+  "version": "1.0.0",
+  "description": "Researching a listed company from its annual report, ratios, earnings calls and valuation. 18 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/stock-research-skills/",
+  "repository": "https://github.com/asimcreative/stock-research-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "stock-research",
+    "fundamental-analysis",
+    "equity-research"
+  ]
+}
