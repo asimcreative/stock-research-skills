@@ -1,10 +1,10 @@
 ---
 name: business-model-and-moat-analysis
-description: Describes how a listed company makes money and tests any claimed competitive advantage against evidence in its filings, such as stable gross margins through cost swings, customer retention, returns on capital over a cycle and market share, while listing the threats that could erode it. Use when someone asks "how does this company make money", "does it have a moat", "what is the competitive advantage", "is the business durable", or "explain the business model".
+description: Explains how a listed company makes money and tests any claimed competitive advantage or economic moat against evidence in its filings, such as stable gross margins, customer retention, returns on capital over a cycle and market share, then lists what could wear it down. Use when someone asks "how does this company make money", "does this stock have a moat", "what is its competitive advantage", "explain the business model" or "is the business durable".
 license: MIT
 ---
 
-# Business Model and Moat Analysis
+# Business Model and Economic Moat Analysis
 
 Before any ratio, the user needs to know what the company sells, why customers pay for it, and why a competitor has not taken that business away. A "moat" is a lasting reason that a company can keep earning good returns while others try to copy it. Many companies are said to have one. Fewer can show it in their numbers. This skill writes the business model in plain words and then treats each claimed advantage as a claim to be tested.
 

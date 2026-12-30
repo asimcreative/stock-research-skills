@@ -1,10 +1,10 @@
 ---
 name: share-count-and-dilution-check
-description: Tracks how a company's share count changes over time and why, separating new shares from share-based pay, acquisitions, convertibles and capital raises from shares bought back, applying the treasury stock method to options, and showing whether profit growth survives on a per-share basis. Use when someone asks "how much dilution is there", "are buybacks offsetting stock compensation", "basic vs diluted shares", "why is EPS growing slower than profit", or "check the share count".
+description: Tracks how a company's share count changes and why, separating new shares from stock-based compensation, acquisitions, convertibles and capital raises from shares bought back, applying the treasury stock method to options, and showing whether growth survives on a per-share basis. Use when someone asks "how much share dilution is there", "are buybacks offsetting stock compensation", "basic vs diluted shares", "why is EPS growing slower than profit" or "check the share count".
 license: MIT
 ---
 
-# Share Count and Dilution Check
+# Share Dilution, Buybacks and Stock-Based Compensation Check
 
 An owner's slice of the company shrinks every time new shares are issued and grows when shares are bought back and cancelled. A company can double its profit and still give each shareholder less if it doubled the share count to get there. This skill builds a history of the share count, names the sources of change, and restates growth per share. It explains the arithmetic only; whether the dilution is acceptable is for the user to judge.
 
@@ -32,7 +32,7 @@ extra shares = options in the money
 
 The idea: when options are exercised, the company receives the exercise price and is assumed to use that money to buy back shares at the current price.
 
-Hypothetical: 4 million options with an exercise price of 10, share price 25. Money received 40 million buys back 1.6 million shares. Net extra shares = 4 - 1.6 = 2.4 million. Restricted units have no exercise price, so all of them count once they are expected to vest.
+Hypothetical: 4 million options with an exercise price of 10, share price 25. Money received 40 million buys back 1.6 million shares. Net extra shares = 4 - 1.6 = 2.4 million. Restricted units have no exercise price, so a simple estimate counts all units expected to vest. The accounting rules for diluted EPS also treat the cost not yet expensed as if it were money received, so the company's reported diluted count can be lower than this simple estimate. Say which one is used.
 
 For convertibles, check the conversion price against the share price and read the terms. Some can be settled in cash, which changes the share effect.
 

@@ -1,10 +1,10 @@
 ---
 name: financial-data-source-check
-description: Verifies figures taken from stock data websites, screeners and summaries against the company's own filings, finding mismatches caused by different definitions, adjusted versus statutory profit, trailing periods, currency, units, share counts and stale data, and records where every number came from. Use when someone asks "why does this site show a different P/E", "are these numbers right", "where do I find the official filings", "check this data against the annual report", or pastes figures from a screener.
+description: Verifies figures from stock data websites, screeners and summaries against the company's own filings, finds mismatches caused by adjusted versus statutory profit, trailing periods, currency, units, share counts and stale data, and keeps a source log for every number. Use when someone asks "why do two sites show a different P/E", "are these stock numbers right", "where do I find a company's official filings", "check this against the annual report", or pastes figures from a screener.
 license: MIT
 ---
 
-# Financial Data Source Check
+# Check Stock Data Against the Company's Filings
 
 Data websites and screeners are fast, and they disagree with each other more often than people expect. They choose their own definitions, update at different times, and sometimes make plain errors. Research that rests on their figures inherits those choices without knowing it. This skill traces each number the user relies on back to a primary source, explains any difference, and leaves a record of where every figure came from.
 
@@ -55,6 +55,8 @@ Figure | Value used | Definition | Period | Source (document, page/note) | Date 
 - Dividends per share including or excluding a special dividend.
 - Currency conversion at a different rate or date.
 - Stale data after a restatement or a share split.
+- Market value built from one share class only, when the company has two or more classes or listings.
+- Enterprise value mixing today's share price with net debt from a balance sheet that is many months old.
 
 ## Hand-over
 

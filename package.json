@@ -2,7 +2,7 @@
   "name": "stock-research-skills",
   "version": "1.0.0",
   "private": true,
-  "description": "Agent skills for researching a listed company: reports, ratios, calls, valuation",
+  "description": "Stock research agent skills: fundamental analysis, ratios, DCF, 10-K",
   "type": "module",
   "license": "MIT",
   "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",

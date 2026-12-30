@@ -1,10 +1,10 @@
 ---
 name: balance-sheet-health-check
-description: Checks whether a company can meet its obligations by reading the balance sheet and its notes for liquidity, net debt including leases, debt maturities and covenants, working capital trends, goodwill, pensions and hidden liabilities. Use when someone asks "how much debt does this company have", "is the balance sheet strong", "can they pay their debts", "what is net debt", or "check the balance sheet" for a non-financial company.
+description: Checks whether a company can pay its debts by reading the balance sheet and its notes for liquidity ratios, net debt including leases, net debt to EBITDA, debt maturities and covenants, working capital days, goodwill, pensions and hidden liabilities. Use when someone asks "how much debt does this company have", "is the balance sheet strong", "how to analyse a balance sheet", "what is net debt", "current ratio" or "can they pay their debts" for a non-financial company.
 license: MIT
 ---
 
-# Balance Sheet Health Check
+# Balance Sheet Analysis: Debt, Liquidity and Net Debt
 
 A company rarely fails because profit dipped. It fails because cash ran out when a bill or a loan fell due. The balance sheet is a snapshot of what the company owns and owes on one date, and the notes explain when those debts must be paid. This skill tests the snapshot for strain. It suits ordinary trading and industrial companies. Banks, insurers and other financial firms have balance sheets that work differently and need their own measures, so say so if the user brings one.
 
@@ -37,14 +37,14 @@ net debt = short-term borrowings + long-term borrowings
 
 Keep the pairing consistent. Under IFRS 16, and for finance leases under US GAAP, lease costs leave operating expenses, which raises EBITDA. If EBITDA includes that lift, the lease liabilities belong in debt. Cash held in restricted accounts or in countries with currency controls may not be usable to repay debt; the notes sometimes say so.
 
-Hypothetical example: borrowings 800, lease liabilities 200, cash 150. Net debt is 850. EBITDA is 400, so net debt is about 2.1 times EBITDA. Of the borrowings, 300 falls due within twelve months, against cash of 150. The company must refinance or generate the difference, so the question becomes whether lenders will roll it over and at what rate.
+Hypothetical example: borrowings 800, lease liabilities 200, cash 150. Net debt is 800 + 200 - 150 = 850. EBITDA, with lease costs already excluded, is 400, so net debt is about 2.1 times EBITDA (850 / 400 = 2.125). Of the borrowings, 300 falls due within twelve months, against cash of 150. The company must refinance or generate the difference, so the question becomes whether lenders will roll it over and at what rate.
 
 Then read:
 
 - **Maturity profile.** A large amount due in one year is a refinancing risk, especially when credit is tight.
 - **Fixed or floating.** Floating-rate debt raises interest cost when rates rise.
 - **Currency of the debt.** Debt in a currency the company does not earn in can grow when exchange rates move.
-- **Covenants.** Limits such as maximum debt to EBITDA or minimum interest cover. Note how much headroom exists. A breach can let lenders demand early repayment.
+- **Covenants.** Limits such as maximum debt to EBITDA or minimum interest cover. Note how much headroom exists. A breach can let lenders demand early repayment. Covenant definitions are set in the loan agreement and often differ from the reported figures (for example, leases excluded or certain costs added back), so use the company's own covenant figure where it discloses one, and do not assume headroom from reported numbers.
 - **Interest cover.** Operating profit divided by interest expense. Low cover leaves little room for a bad year.
 
 ## Working capital trend

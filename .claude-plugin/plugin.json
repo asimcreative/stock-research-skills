@@ -1,7 +1,7 @@
 {
   "name": "stock-research-skills",
   "version": "1.0.0",
-  "description": "Researching a listed company from its annual report, ratios, earnings calls and valuation. 18 skills.",
+  "description": "Fundamental analysis of stocks: reading annual reports and 10-Ks, financial ratios, cash flow, earnings calls, DCF and valuation multiples. 18 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -16,7 +16,7 @@
     "codex",
     "skills",
     "stock-research",
-    "fundamental-analysis",
-    "equity-research"
+    "stock-analysis",
+    "fundamental-analysis"
   ]
 }

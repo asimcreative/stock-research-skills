@@ -1,10 +1,10 @@
 ---
 name: industry-primer-builder
-description: Builds a short primer on the industry a company operates in before judging the company, covering how money flows through the value chain, what drives demand and costs, the measures insiders use, how cyclical it is, the role of regulation, and which questions separate strong firms from weak ones. Use when someone says "I don't understand this industry", "explain how airlines make money", "what metrics matter for banks or retailers", "industry overview", or starts researching a company in an unfamiliar sector.
+description: Builds a short industry analysis before judging a company, covering how money flows through the value chain, what drives demand and costs, the key metrics insiders use, how cyclical the sector is, the role of regulation, and the questions that separate strong firms from weak ones. Use when someone says "I don't understand this industry", "how do airlines make money", "what metrics matter for banks or retailers", "industry overview" or starts researching a company in an unfamiliar sector.
 license: MIT
 ---
 
-# Industry Primer Builder
+# Industry Analysis Primer for Stock Research
 
 A company's numbers only make sense against its industry. Inventory of six months is a problem for a fresh food retailer and normal for a jeweller. Thin margins are fine for a distributor that turns over its stock quickly. This skill builds a two-page primer on how an industry works, so that later analysis of one company asks the right questions. It describes how the sector works; it does not pick winners.
 

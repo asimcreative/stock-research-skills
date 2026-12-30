@@ -1,10 +1,10 @@
 ---
 name: income-statement-analysis
-description: Breaks down a company's income statement over several years to show where revenue growth came from (organic, acquired, currency, price or volume), how margins moved at each level, which items were one-offs, and whether earnings per share grew for the right reasons. Use when someone asks "is this company really growing", "why did margins fall", "analyse the income statement", "what is organic growth", or "is profit growth real".
+description: Breaks down a company's income statement over several years to show where revenue growth came from (organic, acquired, currency, price or volume), how gross and operating margins moved, which items were one-offs, and whether earnings per share grew for the right reasons. Use when someone asks "how to analyse an income statement", "is this company really growing", "what is organic growth", "why did margins fall" or "is the profit growth real".
 license: MIT
 ---
 
-# Income Statement Analysis
+# Income Statement Analysis: Organic Growth, Margins and One-Offs
 
 The income statement shows revenue, costs and profit for a period. A headline like "profit up 25%" can hide a dozen different stories: a price rise, an acquisition, a weak currency flattering foreign sales, a one-off gain, a lower tax rate or fewer shares. This skill takes the statement apart line by line so the user knows which story is true. It reads numbers; it never turns them into a buy or sell call.
 
@@ -20,11 +20,16 @@ The income statement shows revenue, costs and profit for a period. A headline li
 Total growth is a sum of parts. Separate them using the company's own disclosures and say where each figure came from.
 
 ```text
-reported growth  = organic growth + acquisitions - disposals + currency effect
-organic revenue  = this year revenue - revenue from businesses bought this year
+reported growth  = organic growth + acquisition effect - disposal effect + currency effect
+                   (each in percentage points of last year's revenue, roughly additive)
+organic revenue  = this year revenue
+                   - revenue from businesses owned for less than twelve months
                    - currency effect (if disclosed)
-organic growth   = organic revenue / last year revenue (excluding disposed units) - 1
+comparable base  = last year revenue - revenue of businesses sold since
+organic growth   = organic revenue / comparable base - 1
 ```
+
+A business bought partway through last year still adds non-organic revenue this year, for the months not in last year's figures. Companies define organic growth in their own ways, so quote their definition.
 
 Hypothetical example: revenue rose from 1,000 to 1,200, so 20% reported. The notes say a business bought in the year added 120 and currency moves added 30. Organic revenue is 1,200 - 120 - 30 = 1,050, so organic growth is 5%. The company grew a quarter as fast as the headline suggests.
 

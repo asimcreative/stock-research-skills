@@ -1,10 +1,10 @@
 ---
 name: dividend-sustainability-check
-description: Judges whether a company's dividend is covered by its earnings and free cash flow, how debt, capital needs, the business cycle and the stated payout policy affect it, and why a very high yield can signal a cut rather than a bargain. Use when someone asks "is this dividend safe", "can they keep paying the dividend", "payout ratio", "dividend cover", "why is the yield so high", or "will the dividend be cut".
+description: Judges whether a company's dividend is covered by its earnings and free cash flow, using the payout ratio, dividend cover and cash payout, and weighs debt, capital needs, the business cycle and the stated dividend policy, including why a very high dividend yield can signal a cut. Use when someone asks "is this dividend safe", "will the dividend be cut", "what is the payout ratio", "dividend cover", "why is the yield so high" or "is this a dividend trap".
 license: MIT
 ---
 
-# Dividend Sustainability Check
+# Dividend Safety Check: Payout Ratio and Dividend Cover
 
 A dividend is paid from cash, so the question is whether the business produces enough cash, after what it must spend to keep going, to keep paying. Boards can borrow to keep a dividend for a while, and they can cut it at any time; most dividends are not promised. This skill measures cover from several angles and lists what could force a cut. It does not predict what a board will decide, and it does not recommend buying for income.
 
@@ -45,7 +45,7 @@ Hypothetical example: EPS 2.00, dividend 1.50, so earnings payout 75% and cover 
 dividend yield = dividends per share over the last year / current share price
 ```
 
-The yield rises when the price falls. A yield far above the company's own history or its peers often means the market expects a cut or doubts the business. It can also follow a special dividend that will not repeat. Check which before treating a high yield as income the user can rely on. The user should supply the current price.
+This is a trailing yield. Many sites show a forward yield built on expected or announced dividends instead, so check which one a quoted figure uses. The yield rises when the price falls. A yield far above the company's own history or its peers often means the market expects a cut or doubts the business. It can also follow a special dividend that will not repeat. Check which before treating a high yield as income the user can rely on. The user should supply the current price.
 
 ## Record over time
 

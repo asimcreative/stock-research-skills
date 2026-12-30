@@ -1,17 +1,17 @@
 ---
 name: annual-report-reader
-description: Guides a first read of a listed company's annual report or yearly filing in a fixed order, from the auditor's opinion and segment note to the statements, notes and risk factors, and turns it into one page of referenced notes. Use when someone asks "how do I read an annual report", "help me go through this 10-K", "what matters in this annual report", or shares a report and wants more than the chairman's letter.
+description: Guides a first read of a listed company's annual report or 10-K in a set order, from the auditor's opinion and segment note to the financial statements, notes and risk factors, and turns it into one page of referenced notes. Use when someone asks "how do I read an annual report", "help me go through this 10-K", "what should I look for in an annual report", "summarise this annual report", or shares a report and wants more than the chairman's letter.
 license: MIT
 ---
 
-# Annual Report Reader
+# How to Read an Annual Report or 10-K
 
 An annual report is the company's own account of its year, with audited statements inside it. The audited and legally required parts deserve attention before the parts written to impress. This skill sets a reading order, says what to note from each part, and ends with a one-page summary the user can come back to next year. It explains what the report says. It does not say whether to buy or sell the shares.
 
 ## Pin down the document first
 
 - Company, ticker, exchange and the year in question.
-- Confirm it is the full annual report or the official yearly filing, not an investor presentation, a press release or a summary. In the US the yearly filing is the Form 10-K, and foreign issuers file a Form 20-F. Other countries use other names and formats, so ask where the company is listed and get the file from the exchange, the regulator's filing system or the company's investor relations page.
+- Confirm it is the full annual report or the official yearly filing, not an investor presentation, a press release or a summary. In the US the yearly filing is the Form 10-K, found on the regulator's public EDGAR system, and many foreign issuers file a Form 20-F there instead. Other countries use other names and formats, so ask where the company is listed and get the file from the exchange, the regulator's filing system or the company's investor relations page.
 - Accounting standards: IFRS, US GAAP or a local standard. Some items sit in different places depending on the standard.
 - Reporting currency and units (thousands or millions). Write them at the top of the notes. Mixing units is the most common slip in company research.
 - Fiscal year end. Many companies do not close their year in December, which matters when comparing them with peers.

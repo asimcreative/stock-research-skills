@@ -1,10 +1,10 @@
 ---
 name: cash-flow-quality-check
-description: Tests whether reported profit turns into cash by comparing operating cash flow with net profit, splitting working capital moves, separating maintenance from growth spending, and computing free cash flow under a stated definition that treats leases, share-based pay and interest consistently. Use when someone asks "is the profit real", "what is free cash flow", "why is cash flow lower than earnings", or "check the cash flow statement".
+description: Tests whether reported profit turns into cash by comparing operating cash flow with net profit, explaining working capital moves, separating maintenance from growth capex, and calculating free cash flow under one stated definition that treats leases, share-based pay and interest consistently. Use when someone asks "how do I calculate free cash flow", "is the profit real", "why is cash flow lower than earnings", "cash conversion" or "analyse the cash flow statement".
 license: MIT
 ---
 
-# Cash Flow Quality Check
+# Cash Flow Analysis and Free Cash Flow Calculation
 
 Profit depends on accounting choices about timing. Cash in the bank does not. Over several years, a healthy company turns most of its profit into operating cash. When it persistently does not, something in the earnings deserves a closer look. This skill compares the two, finds the gap, and computes free cash flow under a definition written down for the user. It describes the cash picture and leaves any investment decision with the user.
 
@@ -12,7 +12,7 @@ Profit depends on accounting choices about timing. Cash in the bank does not. Ov
 
 - Cash flow statements for five years if available, plus income statements and balance sheets for the same years.
 - Notes on property and equipment, intangibles (especially capitalised development or software costs), leases, share-based payments, and acquisitions.
-- The accounting standard and the year. IFRS reporters have long been allowed to choose where interest paid appears (operating or financing), while US GAAP puts it in operating cash flow. IFRS 18, which applies to reporting periods starting in 2027 or later, removes most of that choice for ordinary companies. Read the cash flow policy note to see where this company puts interest, because it changes comparisons between companies.
+- The accounting standard and the year. IFRS reporters have long been allowed to choose where interest paid appears (operating or financing), while US GAAP puts it in operating cash flow. IFRS 18, which applies to annual periods starting on or after 1 January 2027 (earlier adoption is allowed), removes most of that choice for companies whose main business is not lending or investing. Check which standard the company applied in each year, because the change can break a multi-year comparison. Read the cash flow policy note to see where this company puts interest, because it changes comparisons between companies.
 
 ## Step one: conversion
 

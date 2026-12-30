@@ -1,10 +1,10 @@
 ---
 name: discounted-cash-flow-basics
-description: Builds a simple two-stage discounted cash flow estimate with every assumption written down, the terminal value's share of the total shown, a sensitivity table across discount rates and growth, and a reverse version that asks what the current price assumes. Use when someone asks "how do I do a DCF", "what is this company worth", "intrinsic value calculation", "what growth is priced in", or "check my DCF assumptions".
+description: Builds a simple two-stage discounted cash flow (DCF) model with every assumption written down, shows how much of the value comes from the terminal value, prints a sensitivity table across discount rates and terminal growth, and runs a reverse DCF to show what growth the share price implies. Use when someone asks "how do I do a DCF", "intrinsic value calculation", "what is this company worth", "what growth is priced in", "reverse DCF" or "check my DCF assumptions".
 license: MIT
 ---
 
-# Discounted Cash Flow Basics
+# DCF Valuation: Simple Discounted Cash Flow and Reverse DCF
 
 A discounted cash flow (DCF) estimate says: if the business produces these cash flows, and money in the future is worth less than money now at this rate, the business is worth about this much today. Every part of that sentence is an assumption. The value of doing a DCF is less the final number and more seeing which assumptions the answer depends on. This skill builds a plain two-stage model, shows how sensitive it is, and turns it around to ask what the market price already assumes. It never presents the result as a fair value or a target price.
 
@@ -14,7 +14,7 @@ A discounted cash flow (DCF) estimate says: if the business produces these cash 
 - **Starting cash flow.** A normal year, not a peak or a trough. For cyclical companies, use an average across a cycle and say so. Start from operating cash flow minus all capital spending (tangible and intangible). If interest paid sits inside operating cash flow, add it back, after tax, because the firm-wide rate already pays lenders. If lease payments are not subtracted, lease liabilities must go into net debt in the bridge. The simple free cash flow in the cash flow quality check is a to-equity figure, so adjust it before using it here.
 - **Stage one.** A period of five to ten years with an explicit growth rate, or a year-by-year path.
 - **Discount rate.** It reflects the return investors demand for the risk. There are formal methods (such as a weighted average cost of capital), but each input to them is an estimate too. Ask the user for a rate, or show a range. Do not state current interest rates or market risk premiums from memory; they change, so the user should check a current source.
-- **Terminal growth.** Growth forever after stage one. It must be below the discount rate, and it should not exceed the long-run growth of the economy the company sells into, since no company can outgrow its economy forever.
+- **Terminal growth.** Growth forever after stage one. It must be below the discount rate, and it should not exceed the long-run growth of the economy the company sells into, since no company can outgrow its economy forever. Keep the discount rate, growth and cash flows in the same terms: all nominal (including inflation) or all real, and all in the same currency.
 - **Bridge to equity.** Net debt including leases if the cash flow is before lease payments, minority interests, and other claims such as pension deficits. Diluted share count.
 
 ## The arithmetic
@@ -29,7 +29,7 @@ equity value    = enterprise value - net debt - other claims
 per share       = equity value / diluted shares
 ```
 
-A small script in this folder, [dcf.py](dcf.py), does this and prints a sensitivity table. It uses only the Python standard library.
+A small script in this folder, [dcf.py](dcf.py), does this and prints a sensitivity table. Give it `--price` as well and it also solves for the stage-one growth that the price implies. It uses only the Python standard library. The script works in years and treats each cash flow as arriving at the year end; some analysts discount from mid-year instead, which gives a somewhat higher value. Say which convention is used.
 
 ## Worked example
 
@@ -56,7 +56,7 @@ A one-point change in one input moves the answer by about 10% to 18%. Moving bot
 
 ## Reverse it: what does the price assume?
 
-Instead of guessing growth, take the current share price, rebuild equity and enterprise value from it, and solve for the stage-one growth that makes the model match. Then ask whether that growth is plausible against the company's history and its market. Saying "the price implies 12% growth for ten years, and the company has grown 5% a year for the last ten" is a clearer statement than a single fair value. The user supplies the current price; do not quote one from memory.
+Instead of guessing growth, take the current share price, rebuild equity and enterprise value from it, and solve for the stage-one growth that makes the model match. Then ask whether that growth is plausible against the company's history and its market. Saying "the price implies 12% growth for ten years, and the company has grown 5% a year for the last ten" is a clearer statement than a single fair value. With the worked example's inputs, the script shows that a price of 30 implies about 10.3% growth a year for five years, against the 6% assumed. Hold the other inputs fixed when solving, and say so, because a different discount rate gives a different implied growth. The user supplies the current price; do not quote one from memory.
 
 ## Common mistakes to catch
 
@@ -65,6 +65,7 @@ Instead of guessing growth, take the current share price, rebuild equity and ent
 - Capital spending that falls while revenue grows fast. Growth needs investment.
 - Share-based pay ignored: either subtract it as a cost or use a diluted share count that grows.
 - Terminal growth at or above the discount rate, which makes the formula break down.
+- A terminal cash flow that assumes growth with no reinvestment. Growth forever needs investment forever: roughly, reinvestment as a share of after-tax operating profit = growth / return on new capital. A business growing 3% a year at a 10% return on new capital must reinvest about 30% of its after-tax operating profit, so a final-year cash flow taken from a period of low capital spending overstates the terminal value.
 - Counting cash twice: once in the cash flows and again in the net debt bridge.
 - Using today's share count for a company that issues many new shares each year.
 

@@ -1,17 +1,17 @@
 ---
 name: management-and-governance-check
-description: Reviews who runs and controls a listed company and how they are held to account, covering ownership and voting control, board independence, executive pay measures, related party dealings, auditor and finance chief changes, insider share dealings, and management's record of doing what it said. Use when someone asks "is management trustworthy", "who controls this company", "check the governance", "how is the CEO paid", or "has management kept its promises".
+description: Reviews who runs and controls a listed company and how they are held to account, covering major shareholders and voting control, board independence, executive pay measures, related party deals, auditor and finance chief changes, insider buying and selling, and management's record of keeping its promises. Use when someone asks "is management trustworthy", "who controls this company", "check the corporate governance", "how is the CEO paid" or "are insiders selling".
 license: MIT
 ---
 
-# Management and Governance Check
+# Management and Corporate Governance Check
 
 Shareholders own the company, but managers run it and boards are meant to watch them. Good governance means the people making decisions are rewarded for outcomes that also help minority shareholders, and that someone independent can say no. This skill gathers the facts from public filings and builds a record of what management promised and delivered. It reports facts and patterns. It never accuses anyone of wrongdoing; where something looks odd, it frames it as a question.
 
 ## Where the facts live
 
 - The annual report's governance section and remuneration (pay) report.
-- In the US, the proxy statement filed ahead of the annual meeting, and insider dealing forms. Other countries have their own disclosures for director dealings and large shareholdings, with different thresholds and deadlines; ask where the company is listed and check the exchange or regulator's rules.
+- In the US, the proxy statement filed ahead of the annual meeting, and the forms insiders file when they buy or sell shares (such as Form 4). Other countries have their own disclosures for director dealings and large shareholdings, with different thresholds and deadlines; ask where the company is listed and check the exchange or regulator's rules.
 - Notes on related party transactions.
 - Exchange announcements about director appointments, resignations and auditor changes.
 - Past results releases and call transcripts, for the promise record.

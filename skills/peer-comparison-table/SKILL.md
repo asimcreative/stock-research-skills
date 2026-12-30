@@ -1,10 +1,10 @@
 ---
 name: peer-comparison-table
-description: Builds a fair side-by-side table of a company and its real competitors, choosing peers by what they sell and to whom, aligning fiscal years, currencies, accounting standards and adjusted measures, and using medians so one outlier does not skew the picture. Use when someone asks "compare this company with its competitors", "who are the peers", "is this margin good for the industry", "build a comps table", or "how does it stack up against rivals".
+description: Builds a fair side-by-side comparison of a company and its real competitors, choosing peers by what they sell and to whom, aligning fiscal years, currencies, accounting standards and adjusted measures, and using medians and ranges so one outlier does not skew the picture. Use when someone asks "compare this company with its competitors", "who are the peers", "build a comps table", "is this margin good for the industry" or "how does it stack up against rivals".
 license: MIT
 ---
 
-# Peer Comparison Table
+# Peer Comparison Table for Comparable Company Analysis
 
 A number means little alone. An operating margin of 12% is strong for a grocer and weak for a software firm. Comparing a company with its peers tells the user what is normal in that industry and where this company stands out. The hard part is not the arithmetic. It is choosing honest peers and making sure every figure in the table was measured the same way.
 

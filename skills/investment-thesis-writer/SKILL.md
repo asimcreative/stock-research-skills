@@ -1,10 +1,10 @@
 ---
 name: investment-thesis-writer
-description: Turns research on a listed company into a short written thesis with a clear claim, the evidence for it, what the current price seems to assume, the main risks, the specific facts that would prove it wrong, and dates to review it, so the user can test their reasoning later. Use when someone says "write up my investment thesis", "why do I own this stock", "help me write a stock pitch", "bull and bear case", or "what would make me sell".
+description: Turns research on a listed company into a short written investment thesis with a clear claim, the evidence for it, what the current price seems to assume, the bear case, specific risks, the facts that would prove it wrong, and dates to review it. Use when someone says "write up my investment thesis", "help me write a stock pitch", "bull and bear case", "why do I own this stock" or "what would make me sell".
 license: MIT
 ---
 
-# Investment Thesis Writer
+# How to Write an Investment Thesis
 
 A thesis is a short written argument about a company that can be checked later. Writing it down before acting makes vague hopes visible and gives the user a fixed record to compare with what happens. A good thesis names what would prove it wrong. This skill helps the user write one from their own research. The thesis is theirs; the agent organises it, tests it, and points out gaps. It does not supply the conclusion, and it never places or suggests a trade.
 
@@ -13,7 +13,7 @@ A thesis is a short written argument about a company that can be checked later. 
 - What research is done already? A thesis rests on the annual report, the cash flow, the balance sheet and the valuation. If key parts are missing, say which and offer the matching skill.
 - What does the user believe, in their own words, and over what time frame?
 - Is this a reason to own, a reason to avoid, or a watch-list note?
-- Will anyone else read it? If it is for a club or a public post, remind them that publishing claims about a company carries legal duties, and that sharing it is their call.
+- Will anyone else read it? If it is for a club or a public post, remind them that publishing claims about a company carries legal duties (rules on defamation and, in many countries, on promoting securities), and that sharing it is their call. The agent never posts or sends the thesis for them without their clear OK.
 
 ## Shape of the thesis
 
