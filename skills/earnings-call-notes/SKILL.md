@@ -1,10 +1,10 @@
 ---
 name: earnings-call-notes
-description: Prepares for and takes structured notes on a company's earnings call or its transcript, capturing guidance changes, new or dropped metrics, answers that dodged the question and shifts in wording since the last call, while keeping facts, quotes and impressions apart. Use when someone says "summarise this earnings call", "what did management say", "help me listen to the conference call", "read this transcript", or "did guidance change".
+description: Prepares for and takes structured notes on a company's earnings call or its transcript, capturing guidance changes, new or dropped metrics, answers that dodged the question and shifts in wording since the last call, with facts, short quotes and impressions kept apart. Use when someone says "summarise this earnings call", "what did management say on the call", "earnings call transcript summary", "did guidance change" or "help me listen to the conference call".
 license: MIT
 ---
 
-# Earnings Call Notes
+# Earnings Call Notes and Transcript Summary
 
 Most listed companies hold a call after their results: prepared remarks from management, then questions from analysts. The prepared part is scripted. The useful material is usually in what changed since last time and in the answers to questions. This skill sets up the call before it starts, takes notes in a fixed shape, and compares them with the previous call so changes stand out.
 

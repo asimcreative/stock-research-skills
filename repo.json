@@ -1,28 +1,85 @@
 {
   "name": "stock-research-skills",
   "title": "Stock Research Skills",
-  "headline": "researching a listed company from its annual report, ratios, earnings calls and valuation",
-  "description": "Agent skills for researching a listed company from its own filings",
-  "intro": "Stock Research Skills is a free, open-source collection of 18 agent skills for researching a listed company: reading the annual report, checking the balance sheet and cash flow, calculating ratios, taking earnings call notes and learning valuation basics. Each skill is a SKILL.md file that tells an AI agent what to gather first, the order of work, the traps to avoid and how to check the result. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "headline": "fundamental analysis of stocks: reading annual reports and 10-Ks, financial ratios, cash flow, earnings calls, DCF and valuation multiples",
+  "description": "Stock research agent skills: fundamental analysis, ratios, DCF, 10-K",
+  "intro": "Stock Research Skills is a free, open-source collection of 18 agent skills for fundamental analysis of stocks: how to read an annual report or 10-K, analyse the balance sheet and cash flow, calculate ratios such as ROE and ROIC, take earnings call notes, and value a company with P/E, EV/EBITDA or a simple DCF. Each skill is a SKILL.md file that tells an AI agent what to gather first, the order of work, the traps to avoid and how to check the result, and none of them gives buy or sell calls. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
   "audience": "For individual investors, students, investment club members and junior analysts who want to understand a company from its own filings instead of headlines and data sites. Each skill turns one research job into clear steps with formulas, worked examples using made-up numbers, checklists and output templates, and keeps facts, sources and opinions apart. The skills teach a research process. They never tell anyone to buy or sell.",
   "notice": "These skills are for education and research practice. They are not financial advice, they make no buy or sell calls, and share prices can fall as well as rise. Check facts against the company's filings and talk to a licensed adviser before making investment decisions.",
   "accent": "#1b3a5c",
   "category": "productivity",
-  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "stock-research", "fundamental-analysis", "equity-research", "annual-report", "financial-statements", "financial-ratios", "valuation", "dcf", "earnings-calls", "investing", "stock-analysis", "investment-research", "value-investing"],
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "stock-research",
+    "stock-analysis",
+    "fundamental-analysis",
+    "equity-research",
+    "investment-research",
+    "financial-analysis",
+    "financial-statements",
+    "financial-ratios",
+    "annual-report",
+    "valuation",
+    "dcf",
+    "earnings-calls",
+    "dividend-investing",
+    "value-investing",
+    "investing"
+  ],
   "tryFirst": [
-    { "problem": "I have a 200-page annual report and no idea where to start.", "skill": "annual-report-reader" },
-    { "problem": "Profit is growing but the company never seems to have any cash.", "skill": "cash-flow-quality-check" },
-    { "problem": "Two websites show a different P/E for the same stock.", "skill": "financial-data-source-check" },
-    { "problem": "I want to know what growth the current share price assumes.", "skill": "discounted-cash-flow-basics" },
-    { "problem": "The dividend yield looks too good to be true.", "skill": "dividend-sustainability-check" },
-    { "problem": "I own a stock but cannot say clearly why, or what would make me sell.", "skill": "investment-thesis-writer" }
+    {
+      "problem": "I have a 200-page annual report and no idea where to start.",
+      "skill": "annual-report-reader"
+    },
+    {
+      "problem": "Profit keeps growing but the company never seems to have any cash.",
+      "skill": "cash-flow-quality-check"
+    },
+    {
+      "problem": "Two websites show a different P/E for the same stock. Which one is right?",
+      "skill": "financial-data-source-check"
+    },
+    {
+      "problem": "How do I do a DCF, and what growth is the current share price assuming?",
+      "skill": "discounted-cash-flow-basics"
+    },
+    {
+      "problem": "The dividend yield looks too good to be true. Is it about to be cut?",
+      "skill": "dividend-sustainability-check"
+    },
+    {
+      "problem": "I own a stock but cannot say clearly why, or what would make me sell.",
+      "skill": "investment-thesis-writer"
+    }
   ],
   "faq": [
-    { "q": "What is fundamental analysis of a stock?", "a": "Fundamental analysis studies the business behind a share: what it sells, how profitable it is, how much cash it produces, how much it owes and what the market price implies. Its main sources are the company's own filings, such as the annual report and interim reports." },
-    { "q": "Where do I find a company's annual report?", "a": "On the company's investor relations page, and in the official filing system of the regulator or stock exchange where it is listed. In the US the yearly filing is the Form 10-K; other countries use their own names and systems." },
-    { "q": "What is the difference between P/E and EV/EBITDA?", "a": "P/E compares the share price with earnings per share, so it looks only at shareholders. EV/EBITDA compares enterprise value (market value plus debt and other claims, minus cash) with operating earnings before depreciation, so it looks at the whole business regardless of how it is financed." },
-    { "q": "Why can reported profit differ from cash flow?", "a": "Profit records revenue and costs when they are earned or incurred, while cash flow records when money actually moves. Customers paying late, inventory building up, non-cash charges and capitalised costs all open a gap between the two." },
-    { "q": "Is a DCF valuation accurate?", "a": "A discounted cash flow estimate is only as good as its assumptions, and small changes in the discount rate or long-term growth move the result a lot. It is most useful for seeing which assumptions matter and what the current price seems to assume, not for a precise value." },
-    { "q": "Can these skills tell me which stocks to buy?", "a": "No. They teach a research process and help organise evidence, but they make no buy or sell recommendations. Investment decisions are yours, and personal advice should come from a licensed adviser." }
+    {
+      "q": "How do I do fundamental analysis of a stock?",
+      "a": "Start with the company's own filings, such as the annual report (Form 10-K in the US) from its investor relations page or the regulator's filing system. Learn how the business makes money, then check revenue growth and margins, cash flow, debt and share count, and only then compare the share price with what the business earns."
+    },
+    {
+      "q": "What is a good P/E ratio?",
+      "a": "There is no single good P/E. It depends on the industry, growth, debt, interest rates and where the business is in its cycle, so compare it with the company's own history and close peers, and check whether it uses statutory or adjusted earnings. A low P/E at peak profits can be a value trap."
+    },
+    {
+      "q": "What is the difference between P/E and EV/EBITDA?",
+      "a": "P/E compares the share price with earnings per share, so it looks only at shareholders. EV/EBITDA compares enterprise value (market value plus debt and other claims, minus cash) with operating earnings before depreciation and amortisation, so it looks at the whole business regardless of how it is financed."
+    },
+    {
+      "q": "How do you calculate free cash flow?",
+      "a": "The common simple version is cash from operations minus capital expenditure, including spending on intangible assets. There is no single official definition, so write down the one you use; for IFRS reporters also subtract lease payments, which sit in financing cash flow, so companies that lease and own assets compare fairly."
+    },
+    {
+      "q": "Is a DCF valuation accurate?",
+      "a": "A discounted cash flow estimate is only as good as its assumptions, and small changes in the discount rate or terminal growth move the result a lot. It is most useful for seeing which assumptions matter and what growth the current price implies, not for a precise value."
+    },
+    {
+      "q": "Can these skills tell me which stocks to buy?",
+      "a": "No. They teach a research process and help organise evidence, but they make no buy or sell recommendations. Investment decisions are yours, and personal advice should come from a licensed adviser."
+    }
   ]
 }

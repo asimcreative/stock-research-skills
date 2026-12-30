@@ -1,10 +1,10 @@
 ---
 name: quarterly-results-review
-description: Reviews a company's quarterly or half-year results release against the same period last year, the company's own guidance and any market estimates the user supplies, separating one-off items, working out single-quarter cash flow from year-to-date figures and noting that interim figures are usually reviewed rather than audited. Use when someone asks "how were the results", "did they beat expectations", "review this quarter", or "what changed in the half-year report".
+description: Reviews a company's quarterly or half-year earnings release against the same period last year, the company's own guidance and any analyst estimates the user supplies, separating one-off items, working out single-quarter cash flow from year-to-date figures, and noting that interim figures are usually reviewed rather than audited. Use when someone asks "how were the results", "did they beat earnings expectations", "review this quarter", "analyse the 10-Q" or "what changed in the half-year report".
 license: MIT
 ---
 
-# Quarterly Results Review
+# Quarterly Earnings Results Review
 
 Results day brings a press release, a slide deck and often a call, all designed to frame the quarter. This skill reads the release in an order that leads with facts: what the numbers were, what they are compared against, and what was unusual. It produces a short review the user can read in five minutes and compare across quarters.
 

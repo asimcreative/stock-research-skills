@@ -1,10 +1,10 @@
 ---
 name: valuation-multiples-basics
-description: Explains and calculates price and enterprise value multiples such as P/E, EV/EBITDA, EV/sales, price to book and free cash flow yield, with market value built from diluted shares, enterprise value bridged item by item, numerators matched to denominators, and the cases where a low multiple is a trap. Use when someone asks "what is the P/E", "is this stock cheap", "how do I calculate enterprise value", "EV/EBITDA explained", or "compare valuations".
+description: Explains and calculates valuation multiples such as P/E, EV/EBITDA, EV/EBIT, EV/sales, price to book and free cash flow yield, with market cap built from diluted shares, enterprise value bridged item by item, numerators matched to denominators, and the cases where a low multiple is a value trap. Use when someone asks "what is the P/E ratio", "is this stock cheap", "how do I calculate enterprise value", "EV/EBITDA explained" or "compare valuations".
 license: MIT
 ---
 
-# Valuation Multiples Basics
+# Valuation Multiples: P/E, EV/EBITDA and Enterprise Value
 
 A multiple divides what the market charges for a company by something the company produces, such as earnings, cash or sales. Multiples are quick and widely quoted, and they are easy to get wrong. The commonest error is pairing a number that belongs to shareholders with one that belongs to all capital providers. This skill builds each multiple from the parts, so the user can see what the number does and does not say. A multiple describes the price; it never shows on its own that a share is a bargain.
 

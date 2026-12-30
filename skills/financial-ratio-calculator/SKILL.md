@@ -1,10 +1,10 @@
 ---
 name: financial-ratio-calculator
-description: Calculates profitability, efficiency, debt and return ratios such as ROE, ROIC, margins, asset turnover and interest cover from a company's statements, with each formula written out, trailing twelve month figures built correctly, average balances used where they belong, and the cases where a ratio stops meaning anything flagged. Use when someone asks "calculate ROE", "what is ROIC", "work out the ratios", or "is this return on capital good".
+description: Calculates financial ratios from a company's statements, including ROE, ROIC, ROA, gross, operating and net margin, asset turnover, interest cover and debt ratios, with each formula written out, trailing twelve month figures built correctly, average balances where they belong, and the cases where a ratio stops meaning anything. Use when someone asks "calculate ROE", "how to calculate ROIC", "work out the financial ratios", "DuPont analysis" or "is this return on capital good".
 license: MIT
 ---
 
-# Financial Ratio Calculator
+# Financial Ratio Calculator: ROE, ROIC, Margins and Interest Cover
 
 Ratios make companies of different sizes comparable, but only when they are computed the same way. Two websites can show two different ROE figures for the same company because one used year-end equity and the other used the average, or one used adjusted profit. This skill computes ratios from the filings with each formula shown, so the user can check every step and compare like with like.
 
@@ -60,7 +60,7 @@ ROE can be split into three drivers, which shows whether a high figure comes fro
 ROE = net margin x asset turnover x (average assets / average equity)
 ```
 
-Hypothetical: margin 8%, turnover 1.2, assets to equity 2.5. ROE = 0.08 x 1.2 x 2.5 = 24%. A peer with the same 24% from a margin of 4% and assets to equity of 5 carries far more debt for the same return.
+Hypothetical: margin 8%, turnover 1.2, assets to equity 2.5. ROE = 0.08 x 1.2 x 2.5 = 24%. A peer with the same turnover of 1.2 reaches the same 24% from a margin of 4% and assets to equity of 5 (0.04 x 1.2 x 5 = 24%). It relies on twice as much balance sheet gearing for the same return, so a fall in margin hurts it far more.
 
 ## When a ratio stops meaning anything
 

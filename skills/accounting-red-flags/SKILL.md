@@ -1,10 +1,10 @@
 ---
 name: accounting-red-flags
-description: Screens a company's filings for warning signs that reported earnings may be weaker than they look, such as receivables or inventory growing faster than sales, rising capitalised costs, changed depreciation lives, recurring "one-off" charges, a widening gap to adjusted profit and auditor changes, and turns each into a question with innocent explanations listed. Use when someone asks "are there red flags in the accounts", "could the earnings be manipulated", "is this company cooking the books", or "check the quality of earnings".
+description: Screens a company's annual reports for accounting red flags and weak earnings quality, such as receivables or inventory growing faster than sales, rising capitalised costs, longer depreciation lives, recurring one-off charges, a widening gap to adjusted profit and auditor changes, and turns each into a neutral question with innocent explanations. Use when someone asks "are there red flags in the accounts", "is this company cooking the books", "could the earnings be manipulated", "check the quality of earnings" or "forensic accounting check".
 license: MIT
 ---
 
-# Accounting Red Flags
+# Accounting Red Flags and Earnings Quality Check
 
 Accounting standards leave room for judgement, and pressure to hit targets can push those judgements in one direction. Most red flags have ordinary explanations. A few lead to real problems. This skill runs a set of checks across several years of filings, records what each one shows, lists the innocent explanations next to the worrying ones, and ends with questions rather than conclusions. It does not accuse anyone of fraud, and it says so in the output.
 
@@ -27,7 +27,7 @@ Work through each one and fill in a row of the results table.
 6. **Recurring one-offs.** Restructuring or "exceptional" charges in most years. Also exceptional gains that keep appearing.
 7. **Adjusted against statutory profit.** A gap that grows over time, or new exclusions each year.
 8. **Provisions and reserves.** Big provisions in a bad year followed by releases that lift later profit. Check the movement table in the provisions note.
-9. **Revenue recognition policy.** Changes in when revenue is recognised, long-term contracts using percentage of completion, or bill-and-hold arrangements.
+9. **Revenue recognition policy.** Changes in when revenue is recognised, revenue on long contracts recognised over time using estimates of progress (such as costs incurred against total expected costs), or bill-and-hold arrangements. A change in the estimate of total contract cost can move profit a lot in one year.
 10. **Goodwill.** Goodwill from a business that is clearly struggling, with no impairment. Read the impairment test assumptions for growth and discount rates that look generous.
 11. **Related parties.** Sales to, or purchases from, entities linked to directors or major shareholders.
 12. **Auditor and finance team.** Auditor resignation or change, qualified opinions, several finance chiefs in a short time, late filings.
@@ -40,7 +40,7 @@ Work through each one and fill in a row of the results table.
 Check | Years showing it | Size of effect | Innocent explanations | Worrying explanations | Question to ask | Source
 ```
 
-Hypothetical row: "Receivable days 62, 64, 71, 80, 91 | rising four years | about 100 tied up against the earlier level | new large customers on longer terms; shift to selling to governments | revenue booked early; customers not paying | What share of receivables is overdue, and what are the terms with the largest customers? | note 15 each year".
+Hypothetical row: "Receivable days 62, 64, 71, 80, 91 | rising four years | on revenue of 1,200, about 95 more cash tied up than at 62 days ((91 - 62) / 365 x 1,200) | new large customers on longer terms; shift to selling to governments | revenue booked early; customers not paying | What share of receivables is overdue, and what are the terms with the largest customers? | note 15 each year".
 
 ## Reading the results together
 
@@ -50,4 +50,4 @@ There are published scoring models that combine ratios like these into a single 
 
 ## Output and wording
 
-Give the results table, a short paragraph on any pattern across checks, and the list of questions. Begin the summary with a line such as "These are questions raised by the filings, not findings of wrongdoing." Use neutral words. If the user intends to publish claims about a named company or person, warn them that defamation law applies and that they should get legal advice before publishing allegations. The screen is a research aid and not a recommendation about the shares.
+Give the results table, a short paragraph on any pattern across checks, and the list of questions. Begin the summary with a line such as "These are questions raised by the filings, not findings of wrongdoing." Use neutral words. If the user intends to publish claims about a named company or person, warn them that defamation law applies and that they should get legal advice before publishing allegations. Never post, send or publish the findings on the user's behalf without their clear OK. The screen is a research aid and not a recommendation about the shares.
