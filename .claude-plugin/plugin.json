@@ -1,6 +1,5 @@
 {
   "name": "stock-research-skills",
-  "version": "1.0.0",
   "description": "Fundamental analysis of stocks: reading annual reports and 10-Ks, financial ratios, cash flow, earnings calls, DCF and valuation multiples. 18 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
